@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-ChildItem -Path . -Filter ''*.cs'' -Recurse | Select-Object FullName\")",
+      "Bash(powershell -Command \"Remove-Item -Path ''obj'' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -Path ''bin'' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -Path ''Claude_CLI.Tests\\\\obj'' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -Path ''Claude_CLI.Tests\\\\bin'' -Recurse -Force -ErrorAction SilentlyContinue\")"
+    ]
+  }
+}
